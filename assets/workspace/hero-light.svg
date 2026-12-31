@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title">
+<title id="title">SuZheAA — Development and backup workspace</title>
+<rect width="1200" height="560" fill="#F4F1EA"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#151515">
+<text x="54" y="55" font-size="20" font-weight="700" letter-spacing="2">INDEPENDENT PRACTICE</text>
+<text x="1146" y="55" text-anchor="end" font-size="20">WORKSPACE / INDEX 002</text>
+<path d="M54 80H1146M54 478H1146" fill="none" stroke="#151515" stroke-width="2"/>
+<text x="48" y="248" font-size="156" font-weight="700" letter-spacing="-7">SuZheAA</text>
+<text x="52" y="405" font-size="116" font-weight="700" letter-spacing="-5">Workspace</text>
+<path d="M840 112V450" stroke="#151515" opacity=".3"/>
+<rect x="942" y="112" width="204" height="204" fill="#BD382B"/>
+<g stroke="#F4F1EA" fill="none" stroke-width="8"><path d="M996 156V274M996 240C996 192 1090 238 1090 171"/>
+<g fill="#BD382B"><circle cx="996" cy="164" r="14"/><circle cx="996" cy="264" r="14"/><circle cx="1090" cy="164" r="14"/></g></g>
+<text x="942" y="365" font-size="22" font-weight="700">HUMAN-LED</text>
+<text x="942" y="397" font-size="19">AI-ASSISTED</text><text x="942" y="425" font-size="19">ENGINEERING</text>
+<text x="54" y="523" font-size="20" font-weight="700" letter-spacing="1">DEVELOPMENT. REVIEW. RECOVERY.</text>
+<text x="1146" y="523" text-anchor="end" font-size="18">02 / PROFILE</text></g></svg>
